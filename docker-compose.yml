@@ -5,7 +5,7 @@ services:
     container_name: temanin-it
     restart: unless-stopped
     ports:
-      - "8085:80"   # ubah port kiri jika 8080 sudah terpakai
+      - "8090:80"   # ubah port kiri jika 8080 sudah terpakai
 
   # OPSIONAL: Cloudflare Tunnel di stack yang sama (tanpa buka port router).
   # Buat tunnel di dashboard Cloudflare Zero Trust, salin token, lalu hapus tanda # di bawah.
