@@ -1,463 +1,1458 @@
 <!doctype html>
 <html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Temanin IT | Servis PC, Website &amp; Bimbingan Tugas IT</title>
-  <meta name="description" content="Temanin IT: servis PC dan laptop, pembuatan website dan sistem sederhana, serta bimbingan tugas IT. Harga jelas, penjelasan mudah dipahami.">
-  <meta name="theme-color" content="#FFFBF3">
-  <meta property="og:title" content="Temanin IT - Temanin kamu urusan IT">
-  <meta property="og:description" content="Servis PC dan laptop, website dan sistem, bimbingan tugas IT.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800;900&family=Inter:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add("js");</script>
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Temanin IT | Servis PC, Website &amp; Bimbingan Tugas IT</title>
+    <meta
+      name="description"
+      content="Temanin IT: servis PC dan laptop, pembuatan website dan sistem sederhana, serta bimbingan tugas IT. Harga jelas, penjelasan mudah dipahami."
+    />
+    <meta name="theme-color" content="#FFFBF3" />
+    <meta property="og:title" content="Temanin IT - Temanin kamu urusan IT" />
+    <meta
+      property="og:description"
+      content="Servis PC dan laptop, website dan sistem, bimbingan tugas IT."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800;900&family=Inter:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a
+      href="#beranda"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-amber focus:px-5 focus:py-2 focus:text-navy"
+      >Lewati ke konten</a
+    >
 
-<a href="#beranda" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-amber focus:px-5 focus:py-2 focus:text-navy">Lewati ke konten</a>
+    <!-- Garis kemajuan scroll -->
+    <div
+      id="progress"
+      class="fixed left-0 top-0 z-[60] h-1 w-full origin-left scale-x-0 bg-amber"
+      aria-hidden="true"
+    ></div>
 
-<!-- Garis kemajuan scroll -->
-<div id="progress" class="fixed left-0 top-0 z-[60] h-1 w-full origin-left scale-x-0 bg-amber" aria-hidden="true"></div>
-
-<header id="site-header" data-scrolled="false" data-hidden="false" class="relative z-50 transition duration-300 md:sticky md:top-0 md:data-[hidden=true]:-translate-y-full md:data-[scrolled=true]:bg-white/95 md:data-[scrolled=true]:shadow-[0_8px_30px_-12px_rgba(16,36,62,0.25)] md:data-[scrolled=true]:backdrop-blur">
-  <div class="mx-auto flex h-20 max-w-6xl items-center justify-between px-4 sm:px-6">
-    <a href="#beranda" class="flex items-center gap-3" aria-label="Temanin IT, ke beranda">
-      <svg width="42" height="38" viewBox="0 0 420 380" aria-hidden="true">
-        <path d="M70 0H350C389 0 420 31 420 70V230C420 269 389 300 350 300H190L90 380V300H70C31 300 0 269 0 230V70C0 31 31 0 70 0Z" fill="#10243E"/>
-        <path d="M105 85L175 150L105 215M220 215H315" fill="none" stroke="#FFB000" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="font-display text-2xl font-extrabold">Temanin <span class="text-amber-ink">IT</span></span>
-    </a>
-    <nav class="hidden items-center gap-8 text-[15px] font-medium md:flex" aria-label="Menu utama">
-      <a data-nav href="#layanan" class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100">Layanan</a>
-      <a data-nav href="#cara-kerja" class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100">Cara kerja</a>
-      <a data-nav href="#tentang" class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100">Tentang</a>
-      <a data-nav href="#testimoni" class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100">Testimoni</a>
-      <a data-nav href="#kontak" class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100">Kontak</a>
-    </nav>
-    <div class="flex items-center gap-2">
-      <a data-wa-link href="#kontak" class="btn btn-navy hidden !min-h-[46px] !px-6 !py-2 text-sm sm:inline-flex">Chat WhatsApp</a>
-      <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu"
-        class="grid h-12 w-12 place-items-center rounded-full hover:bg-navy/5 md:hidden">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="menu-icon" d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-  </div>
-  <nav id="mobile-menu" data-open="false" aria-label="Menu seluler"
-    class="invisible absolute right-4 top-[4.5rem] w-60 origin-top-right scale-95 rounded-2xl bg-white p-2 opacity-0 shadow-[0_24px_50px_-12px_rgba(16,36,62,0.45)] ring-1 ring-navy/10 transition duration-200 data-[open=true]:visible data-[open=true]:scale-100 data-[open=true]:opacity-100 md:hidden">
-    <ul class="flex flex-col text-base font-medium">
-      <li><a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#layanan">Layanan</a></li>
-      <li><a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#cara-kerja">Cara kerja</a></li>
-      <li><a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#tentang">Tentang</a></li>
-      <li><a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#testimoni">Testimoni</a></li>
-      <li><a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#kontak">Kontak</a></li>
-      <li class="p-1 pt-2"><a data-wa-link href="#kontak" class="btn btn-amber w-full !min-h-[46px] !py-2 text-sm">Chat WhatsApp</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main>
-  <!-- ============ HERO ============ -->
-  <section id="beranda" class="relative overflow-hidden">
-    <div class="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-amber/10 blur-3xl" aria-hidden="true"></div>
-    <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-20 pt-8 sm:px-6 lg:grid-cols-12 lg:pb-28 lg:pt-14">
-      <div class="lg:col-span-6">
-        <p class="kicker reveal">Servis &bull; Sistem &bull; Bimbingan</p>
-        <h1 class="reveal mt-5 font-display text-[2.9rem] font-black leading-[1.02] sm:text-6xl lg:text-[4.6rem]" style="--d:100ms">
-          Urusan IT bikin pusing?
-          <span class="relative inline-block whitespace-nowrap">
-            Temanin aja.
-            <svg class="draw absolute -bottom-3 left-0 w-full" viewBox="0 0 300 18" fill="none" preserveAspectRatio="none" aria-hidden="true">
-              <path pathLength="1" d="M3 12C60 3 140 3 205 8C245 11 275 10 297 6" stroke="#FFB000" stroke-width="7" stroke-linecap="round"/>
+    <header
+      id="site-header"
+      data-scrolled="false"
+      data-hidden="false"
+      class="relative z-50 transition duration-300 md:sticky md:top-0 md:data-[hidden=true]:-translate-y-full md:data-[scrolled=true]:bg-white/95 md:data-[scrolled=true]:shadow-[0_8px_30px_-12px_rgba(16,36,62,0.25)] md:data-[scrolled=true]:backdrop-blur"
+    >
+      <div
+        class="mx-auto flex h-20 max-w-6xl items-center justify-between px-4 sm:px-6"
+      >
+        <a
+          href="#beranda"
+          class="flex items-center gap-3"
+          aria-label="Temanin IT, ke beranda"
+        >
+          <svg width="42" height="38" viewBox="0 0 420 380" aria-hidden="true">
+            <path
+              d="M70 0H350C389 0 420 31 420 70V230C420 269 389 300 350 300H190L90 380V300H70C31 300 0 269 0 230V70C0 31 31 0 70 0Z"
+              fill="#10243E"
+            />
+            <path
+              d="M105 85L175 150L105 215M220 215H315"
+              fill="none"
+              stroke="#FFB000"
+              stroke-width="40"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="font-display text-2xl font-extrabold"
+            >Temanin <span class="text-amber-ink">IT</span></span
+          >
+        </a>
+        <nav
+          class="hidden items-center gap-8 text-[15px] font-medium md:flex"
+          aria-label="Menu utama"
+        >
+          <a
+            data-nav
+            href="#layanan"
+            class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100"
+            >Layanan</a
+          >
+          <a
+            data-nav
+            href="#cara-kerja"
+            class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100"
+            >Cara kerja</a
+          >
+          <a
+            data-nav
+            href="#tentang"
+            class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100"
+            >Tentang</a
+          >
+          <a
+            data-nav
+            href="#testimoni"
+            class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100"
+            >Testimoni</a
+          >
+          <a
+            data-nav
+            href="#kontak"
+            class="relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-amber after:transition hover:after:scale-x-100 aria-[current=true]:after:scale-x-100"
+            >Kontak</a
+          >
+        </nav>
+        <div class="flex items-center gap-2">
+          <a
+            data-wa-link
+            href="https://wa.me/6289506405509"
+            class="btn btn-navy hidden !min-h-[46px] !px-6 !py-2 text-sm sm:inline-flex"
+            >Chat WhatsApp</a
+          >
+          <button
+            id="menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Buka menu"
+            class="grid h-12 w-12 place-items-center rounded-full hover:bg-navy/5 md:hidden"
+          >
+            <svg
+              width="26"
+              height="26"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path id="menu-icon" d="M4 7h16M4 12h16M4 17h16" />
             </svg>
-          </span>
-        </h1>
-        <p class="reveal mt-8 max-w-lg text-lg leading-relaxed text-slate2" style="--d:200ms">
-          Temanin IT membantu servis PC dan laptop, membuat website dan sistem sederhana, serta membimbing tugas IT sampai kamu paham. Harga jelas, bahasa mudah.
-        </p>
-        <div class="reveal mt-9 flex flex-wrap items-center gap-x-6 gap-y-4" style="--d:300ms">
-          <a data-wa-link href="#kontak" class="btn btn-amber">Konsultasi via WhatsApp</a>
-          <a href="#cara-kerja" class="group inline-flex min-h-[52px] items-center gap-3 font-semibold">
-            <span class="grid h-14 w-14 place-items-center rounded-full bg-navy text-amber animate-pulsering transition group-hover:scale-110">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
-            </span>
-            <span>Lihat cara kerja</span>
-          </a>
+          </button>
         </div>
       </div>
+      <nav
+        id="mobile-menu"
+        data-open="false"
+        aria-label="Menu seluler"
+        class="invisible absolute right-4 top-[4.5rem] w-60 origin-top-right scale-95 rounded-2xl bg-white p-2 opacity-0 shadow-[0_24px_50px_-12px_rgba(16,36,62,0.45)] ring-1 ring-navy/10 transition duration-200 data-[open=true]:visible data-[open=true]:scale-100 data-[open=true]:opacity-100 md:hidden"
+      >
+        <ul class="flex flex-col text-base font-medium">
+          <li>
+            <a
+              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+              href="#layanan"
+              >Layanan</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+              href="#cara-kerja"
+              >Cara kerja</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+              href="#tentang"
+              >Tentang</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+              href="#testimoni"
+              >Testimoni</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+              href="#kontak"
+              >Kontak</a
+            >
+          </li>
+          <li class="p-1 pt-2">
+            <a
+              data-wa-link
+              href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+              class="btn btn-amber w-full !min-h-[46px] !py-2 text-sm"
+              >Chat WhatsApp</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-      <!-- Ilustrasi hero -->
-      <div id="hero-art" class="reveal relative mx-auto h-[420px] w-full max-w-[540px] sm:h-[500px] lg:col-span-6" style="--d:200ms" aria-hidden="true">
-        <div class="absolute inset-x-2 inset-y-6 animate-blob bg-cream"></div>
-        <div class="absolute right-2 top-2 h-24 w-24 animate-blob rounded-full bg-amber/70"></div>
-        <div class="absolute bottom-6 left-1 h-6 w-6 rounded-full bg-navy"></div>
-        <div class="absolute right-10 top-[46%] h-3 w-3 rounded-full bg-navy/60"></div>
+    <main>
+      <!-- ============ HERO ============ -->
+      <section id="beranda" class="relative overflow-hidden">
+        <div
+          class="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-amber/10 blur-3xl"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-20 pt-8 sm:px-6 lg:grid-cols-12 lg:pb-28 lg:pt-14"
+        >
+          <div class="lg:col-span-6">
+            <p class="kicker reveal">Servis &bull; Sistem &bull; Bimbingan</p>
+            <h1
+              class="reveal mt-5 font-display text-[2.9rem] font-black leading-[1.02] sm:text-6xl lg:text-[4.6rem]"
+              style="--d: 100ms"
+            >
+              Urusan IT bikin pusing?
+              <span class="relative inline-block whitespace-nowrap">
+                Temanin aja.
+                <svg
+                  class="draw absolute -bottom-3 left-0 w-full"
+                  viewBox="0 0 300 18"
+                  fill="none"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    pathLength="1"
+                    d="M3 12C60 3 140 3 205 8C245 11 275 10 297 6"
+                    stroke="#FFB000"
+                    stroke-width="7"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </h1>
+            <p
+              class="reveal mt-8 max-w-lg text-lg leading-relaxed text-slate2"
+              style="--d: 200ms"
+            >
+              Temanin IT membantu servis PC dan laptop, membuat website dan
+              sistem sederhana, serta membimbing tugas IT sampai kamu paham.
+              Harga jelas, bahasa mudah.
+            </p>
+            <div
+              class="reveal mt-9 flex flex-wrap items-center gap-x-6 gap-y-4"
+              style="--d: 300ms"
+            >
+              <a
+                data-wa-link
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                class="btn btn-amber"
+                >Konsultasi via WhatsApp</a
+              >
+              <a
+                href="#cara-kerja"
+                class="group inline-flex min-h-[52px] items-center gap-3 font-semibold"
+              >
+                <span
+                  class="grid h-14 w-14 place-items-center rounded-full bg-navy text-amber animate-pulsering transition group-hover:scale-110"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"
+                    />
+                  </svg>
+                </span>
+                <span>Lihat cara kerja</span>
+              </a>
+            </div>
+          </div>
 
-        <!-- Laptop -->
-        <div data-depth="10" class="absolute left-1/2 top-1/2 w-[80%] max-w-[410px] -translate-x-1/2 -translate-y-[46%] transition-transform duration-300 ease-out">
-          <div class="rounded-t-2xl bg-navy p-2.5 shadow-2xl sm:p-3">
-            <div class="h-[160px] overflow-hidden rounded-lg bg-[#0B1A30] p-3 sm:h-[200px] sm:p-4">
-              <div class="mb-3 flex gap-1.5"><span class="h-2.5 w-2.5 rounded-full bg-white/25"></span><span class="h-2.5 w-2.5 rounded-full bg-white/25"></span><span class="h-2.5 w-2.5 rounded-full bg-amber"></span></div>
-              <div id="term" class="space-y-1 font-mono text-[11px] leading-5 text-sky2 sm:text-[13px] sm:leading-6">
-                <div><span class="text-amber">&gt;</span> diagnosa laptop --keluhan lemot</div>
-                <div class="text-white/60">memeriksa penyimpanan ... ok</div>
-                <div class="text-white/60">memeriksa program startup ... ketemu</div>
-                <div><span class="text-amber">&gt;</span> estimasi biaya dan waktu</div>
-                <div class="text-white/60">disepakati dulu, baru dikerjakan</div>
-                <div><span class="text-amber">&gt;</span> temanin sampai beres</div>
+          <!-- Ilustrasi hero -->
+          <div
+            id="hero-art"
+            class="reveal relative mx-auto h-[420px] w-full max-w-[540px] sm:h-[500px] lg:col-span-6"
+            style="--d: 200ms"
+            aria-hidden="true"
+          >
+            <div
+              class="absolute inset-x-2 inset-y-6 animate-blob bg-cream"
+            ></div>
+            <div
+              class="absolute right-2 top-2 h-24 w-24 animate-blob rounded-full bg-amber/70"
+            ></div>
+            <div
+              class="absolute bottom-6 left-1 h-6 w-6 rounded-full bg-navy"
+            ></div>
+            <div
+              class="absolute right-10 top-[46%] h-3 w-3 rounded-full bg-navy/60"
+            ></div>
+
+            <!-- Laptop -->
+            <div
+              data-depth="10"
+              class="absolute left-1/2 top-1/2 w-[80%] max-w-[410px] -translate-x-1/2 -translate-y-[46%] transition-transform duration-300 ease-out"
+            >
+              <div class="rounded-t-2xl bg-navy p-2.5 shadow-2xl sm:p-3">
+                <div
+                  class="h-[160px] overflow-hidden rounded-lg bg-[#0B1A30] p-3 sm:h-[200px] sm:p-4"
+                >
+                  <div class="mb-3 flex gap-1.5">
+                    <span class="h-2.5 w-2.5 rounded-full bg-white/25"></span
+                    ><span class="h-2.5 w-2.5 rounded-full bg-white/25"></span
+                    ><span class="h-2.5 w-2.5 rounded-full bg-amber"></span>
+                  </div>
+                  <div
+                    id="term"
+                    class="space-y-1 font-mono text-[11px] leading-5 text-sky2 sm:text-[13px] sm:leading-6"
+                  >
+                    <div>
+                      <span class="text-amber">&gt;</span> diagnosa laptop
+                      --keluhan lemot
+                    </div>
+                    <div class="text-white/60">
+                      memeriksa penyimpanan ... ok
+                    </div>
+                    <div class="text-white/60">
+                      memeriksa program startup ... ketemu
+                    </div>
+                    <div>
+                      <span class="text-amber">&gt;</span> estimasi biaya dan
+                      waktu
+                    </div>
+                    <div class="text-white/60">
+                      disepakati dulu, baru dikerjakan
+                    </div>
+                    <div>
+                      <span class="text-amber">&gt;</span> temanin sampai beres
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="-mx-[5%] h-3.5 rounded-b-3xl bg-navy-soft shadow-xl sm:h-4"
+              ></div>
+            </div>
+
+            <!-- Kartu melayang -->
+            <div
+              data-depth="26"
+              class="absolute left-0 top-4 transition-transform duration-300 ease-out sm:left-[-2%]"
+            >
+              <div class="card-float animate-float">
+                <span
+                  class="grid h-10 w-10 flex-none place-items-center rounded-full bg-navy text-amber"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12l5 5L20 7" /></svg
+                ></span>
+                <div class="text-left">
+                  <p class="text-sm font-semibold leading-tight">
+                    Servis selesai
+                  </p>
+                  <p class="text-xs text-slate2">Laptop ngebut lagi</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              data-depth="34"
+              class="absolute bottom-2 right-0 transition-transform duration-300 ease-out sm:right-[-3%]"
+            >
+              <div
+                class="animate-float-alt w-[200px] rounded-2xl bg-white p-3 shadow-[0_18px_40px_-12px_rgba(16,36,62,0.35)] ring-1 ring-navy/5 sm:w-[224px]"
+              >
+                <div
+                  class="mb-2 w-fit max-w-[88%] rounded-2xl rounded-bl-sm bg-[#EEF2F8] px-3 py-2 text-xs sm:text-[13px]"
+                >
+                  Laptopku lemot banget...
+                </div>
+                <div
+                  class="ml-auto w-fit max-w-[88%] rounded-2xl rounded-br-sm bg-amber px-3 py-2 text-xs font-medium text-navy sm:text-[13px]"
+                >
+                  Tenang, kita cek bareng ya!
+                </div>
+              </div>
+            </div>
+
+            <div
+              data-depth="18"
+              class="absolute bottom-10 left-0 hidden transition-transform duration-300 ease-out sm:block sm:left-[-4%]"
+            >
+              <div class="card-float animate-float-alt">
+                <span
+                  class="grid h-10 w-10 flex-none place-items-center rounded-full bg-amber text-navy"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 3h12v18l-3-2-3 2-3-2-3 2z" />
+                    <path d="M9 8h6M9 12h6" /></svg
+                ></span>
+                <div class="text-left">
+                  <p class="text-sm font-semibold leading-tight">
+                    Estimasi jelas
+                  </p>
+                  <p class="text-xs text-slate2">Disepakati di awal</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              data-depth="40"
+              class="absolute right-[6%] top-[22%] transition-transform duration-300 ease-out"
+            >
+              <div
+                class="grid h-14 w-14 animate-float place-items-center rounded-2xl bg-white text-navy shadow-xl ring-1 ring-navy/5"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+                </svg>
               </div>
             </div>
           </div>
-          <div class="-mx-[5%] h-3.5 rounded-b-3xl bg-navy-soft shadow-xl sm:h-4"></div>
         </div>
+      </section>
 
-        <!-- Kartu melayang -->
-        <div data-depth="26" class="absolute left-0 top-4 transition-transform duration-300 ease-out sm:left-[-2%]">
-          <div class="card-float animate-float">
-            <span class="grid h-10 w-10 flex-none place-items-center rounded-full bg-navy text-amber"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
-            <div class="text-left"><p class="text-sm font-semibold leading-tight">Servis selesai</p><p class="text-xs text-slate2">Laptop ngebut lagi</p></div>
+      <!-- ============ MARQUEE ============ -->
+      <div class="overflow-hidden py-6" aria-hidden="true">
+        <div class="marquee-pause -mx-4 -rotate-1 bg-navy py-4 text-white">
+          <div
+            class="flex w-max animate-marquee items-center gap-8 whitespace-nowrap font-display text-xl font-bold"
+          >
+            <div class="flex items-center gap-8">
+              <span>Servis PC dan laptop</span
+              ><span class="text-amber">&#10022;</span><span>Instal ulang</span
+              ><span class="text-amber">&#10022;</span><span>Cleaning</span
+              ><span class="text-amber">&#10022;</span
+              ><span>Upgrade SSD dan RAM</span
+              ><span class="text-amber">&#10022;</span><span>Website</span
+              ><span class="text-amber">&#10022;</span
+              ><span>Sistem sederhana</span
+              ><span class="text-amber">&#10022;</span
+              ><span>Bimbingan tugas IT</span
+              ><span class="text-amber">&#10022;</span><span>Konsultasi IT</span
+              ><span class="text-amber">&#10022;</span>
+            </div>
+            <div class="flex items-center gap-8">
+              <span>Servis PC dan laptop</span
+              ><span class="text-amber">&#10022;</span><span>Instal ulang</span
+              ><span class="text-amber">&#10022;</span><span>Cleaning</span
+              ><span class="text-amber">&#10022;</span
+              ><span>Upgrade SSD dan RAM</span
+              ><span class="text-amber">&#10022;</span><span>Website</span
+              ><span class="text-amber">&#10022;</span
+              ><span>Sistem sederhana</span
+              ><span class="text-amber">&#10022;</span
+              ><span>Bimbingan tugas IT</span
+              ><span class="text-amber">&#10022;</span><span>Konsultasi IT</span
+              ><span class="text-amber">&#10022;</span>
+            </div>
           </div>
         </div>
+      </div>
 
-        <div data-depth="34" class="absolute bottom-2 right-0 transition-transform duration-300 ease-out sm:right-[-3%]">
-          <div class="animate-float-alt w-[200px] rounded-2xl bg-white p-3 shadow-[0_18px_40px_-12px_rgba(16,36,62,0.35)] ring-1 ring-navy/5 sm:w-[224px]">
-            <div class="mb-2 w-fit max-w-[88%] rounded-2xl rounded-bl-sm bg-[#EEF2F8] px-3 py-2 text-xs sm:text-[13px]">Laptopku lemot banget...</div>
-            <div class="ml-auto w-fit max-w-[88%] rounded-2xl rounded-br-sm bg-amber px-3 py-2 text-xs font-medium text-navy sm:text-[13px]">Tenang, kita cek bareng ya!</div>
+      <!-- ============ FINDER MASALAH ============ -->
+      <section id="masalah" class="bg-cream">
+        <div class="mx-auto max-w-4xl px-4 py-16 text-center sm:px-6 md:py-24">
+          <p class="kicker reveal">Bingung mulai dari mana?</p>
+          <h2 class="section-title reveal mt-3" style="--d: 80ms">
+            Masalahmu apa?
+          </h2>
+          <p class="reveal mt-4 text-lg text-slate2" style="--d: 160ms">
+            Pilih yang paling mirip, nanti kami arahkan ke layanan yang pas.
+          </p>
+
+          <div
+            id="finder-chips"
+            class="reveal mt-8 flex flex-wrap justify-center gap-3"
+            style="--d: 220ms"
+            role="group"
+            aria-label="Pilih masalahmu"
+          ></div>
+
+          <div
+            id="finder-result"
+            class="mt-8 hidden rounded-3xl bg-white p-7 text-left shadow-[0_24px_50px_-20px_rgba(16,36,62,0.35)] sm:p-9"
+            aria-live="polite"
+          >
+            <p class="kicker">Saran layanan</p>
+            <h3
+              id="finder-service"
+              class="mt-2 font-display text-3xl font-extrabold"
+            ></h3>
+            <p
+              id="finder-note"
+              class="mt-3 text-lg leading-relaxed text-slate2"
+            ></p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a
+                id="finder-wa"
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                target="_blank"
+                rel="noopener"
+                class="btn btn-amber"
+                >Konsultasikan lewat WhatsApp</a
+              >
+              <a href="#layanan" class="btn btn-ghost">Lihat semua layanan</a>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div data-depth="18" class="absolute bottom-10 left-0 hidden transition-transform duration-300 ease-out sm:block sm:left-[-4%]">
-          <div class="card-float animate-float-alt">
-            <span class="grid h-10 w-10 flex-none place-items-center rounded-full bg-amber text-navy"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>
-            <div class="text-left"><p class="text-sm font-semibold leading-tight">Estimasi jelas</p><p class="text-xs text-slate2">Disepakati di awal</p></div>
+      <!-- ============ LAYANAN ============ -->
+      <section
+        id="layanan"
+        class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24"
+      >
+        <div class="text-center">
+          <p class="kicker reveal">Layanan</p>
+          <h2 class="section-title reveal mt-3" style="--d: 80ms">
+            Yang bisa kami temanin
+          </h2>
+          <p
+            class="reveal mx-auto mt-4 max-w-xl text-lg text-slate2"
+            style="--d: 160ms"
+          >
+            Pilih kategori lalu tanyakan kebutuhanmu. Harga disepakati di awal,
+            tanpa kejutan.
+          </p>
+        </div>
+
+        <div
+          class="reveal mt-8 flex flex-wrap justify-center gap-2"
+          role="group"
+          aria-label="Filter layanan"
+          style="--d: 200ms"
+        >
+          <button
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+            class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber"
+          >
+            Semua
+          </button>
+          <button
+            type="button"
+            data-filter="servis"
+            aria-pressed="false"
+            class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber"
+          >
+            Servis
+          </button>
+          <button
+            type="button"
+            data-filter="sistem"
+            aria-pressed="false"
+            class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber"
+          >
+            Sistem
+          </button>
+          <button
+            type="button"
+            data-filter="bimbingan"
+            aria-pressed="false"
+            class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber"
+          >
+            Bimbingan
+          </button>
+        </div>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article
+            data-cat="servis"
+            class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]"
+            style="--d: 0ms"
+          >
+            <div class="grid h-40 place-items-center rounded-2xl bg-cream">
+              <svg
+                class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="4" width="18" height="12" rx="2" />
+                <path d="M2 20h20M9 8l-2 2 2 2M15 8l2 2-2 2" />
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-3 pt-5">
+              <h3 class="font-display text-2xl font-bold">
+                Servis PC dan laptop
+              </h3>
+              <p class="mt-2 flex-1 text-slate2">
+                Instal ulang, cleaning, ganti thermal paste, upgrade SSD dan
+                RAM.
+              </p>
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-service="Servis PC dan laptop"
+                class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
+                >Tanya layanan ini
+                <span
+                  class="transition group-hover:translate-x-1"
+                  aria-hidden="true"
+                  >&rarr;</span
+                ></a
+              >
+            </div>
+          </article>
+
+          <article
+            data-cat="servis"
+            class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]"
+            style="--d: 100ms"
+          >
+            <div class="grid h-40 place-items-center rounded-2xl bg-[#FFE3A3]">
+              <svg
+                class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.3-4.3M7.5 11h2l1.5-2.5 2 5 1.5-2.5h1" />
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-3 pt-5">
+              <h3 class="font-display text-2xl font-bold">
+                Diagnosa dan troubleshooting
+              </h3>
+              <p class="mt-2 flex-1 text-slate2">
+                Perangkat lemot, tidak mau menyala, error, atau WiFi bermasalah.
+                Dicari penyebabnya dulu.
+              </p>
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-service="Diagnosa dan troubleshooting"
+                class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
+                >Tanya layanan ini
+                <span
+                  class="transition group-hover:translate-x-1"
+                  aria-hidden="true"
+                  >&rarr;</span
+                ></a
+              >
+            </div>
+          </article>
+
+          <article
+            data-cat="sistem"
+            class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]"
+            style="--d: 200ms"
+          >
+            <div class="grid h-40 place-items-center rounded-2xl bg-navy">
+              <svg
+                class="h-16 w-16 text-amber transition duration-300 group-hover:-rotate-6 group-hover:scale-110"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path
+                  d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"
+                />
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-3 pt-5">
+              <h3 class="font-display text-2xl font-bold">
+                Website dan landing page
+              </h3>
+              <p class="mt-2 flex-1 text-slate2">
+                Website profil usaha yang ringan, rapi di HP, dan mudah
+                ditemukan.
+              </p>
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-service="Website dan landing page"
+                class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
+                >Tanya layanan ini
+                <span
+                  class="transition group-hover:translate-x-1"
+                  aria-hidden="true"
+                  >&rarr;</span
+                ></a
+              >
+            </div>
+          </article>
+
+          <article
+            data-cat="sistem"
+            class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]"
+            style="--d: 0ms"
+          >
+            <div class="grid h-40 place-items-center rounded-2xl bg-navy-soft">
+              <svg
+                class="h-16 w-16 text-amber transition duration-300 group-hover:-rotate-6 group-hover:scale-110"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path
+                  d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"
+                />
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-3 pt-5">
+              <h3 class="font-display text-2xl font-bold">Sistem sederhana</h3>
+              <p class="mt-2 flex-1 text-slate2">
+                Aplikasi untuk usaha kecil, misalnya pencatatan data, stok, atau
+                pemesanan. Fitur dan batas revisi ditulis jelas di awal.
+              </p>
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-service="Sistem sederhana"
+                class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
+                >Tanya layanan ini
+                <span
+                  class="transition group-hover:translate-x-1"
+                  aria-hidden="true"
+                  >&rarr;</span
+                ></a
+              >
+            </div>
+          </article>
+
+          <article
+            data-cat="bimbingan"
+            class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]"
+            style="--d: 100ms"
+          >
+            <div class="grid h-40 place-items-center rounded-2xl bg-amber">
+              <svg
+                class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M2 9l10-5 10 5-10 5z" />
+                <path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6" />
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-3 pt-5">
+              <h3 class="font-display text-2xl font-bold">
+                Bimbingan tugas IT
+              </h3>
+              <p class="mt-2 flex-1 text-slate2">
+                Dijelaskan konsepnya, dicari bersama penyebab error, diberi
+                masukan. Tugasnya tetap kamu kerjakan sendiri.
+              </p>
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-service="Bimbingan tugas IT"
+                class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
+                >Tanya layanan ini
+                <span
+                  class="transition group-hover:translate-x-1"
+                  aria-hidden="true"
+                  >&rarr;</span
+                ></a
+              >
+            </div>
+          </article>
+
+          <article
+            data-cat="bimbingan"
+            class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]"
+            style="--d: 200ms"
+          >
+            <div class="grid h-40 place-items-center rounded-2xl bg-cream">
+              <svg
+                class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="5" r="2.5" />
+                <circle cx="5" cy="19" r="2.5" />
+                <circle cx="19" cy="19" r="2.5" />
+                <path d="M12 7.5v4M12 11.5l-6 5.5M12 11.5l6 5.5" />
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-3 pt-5">
+              <h3 class="font-display text-2xl font-bold">
+                Konsultasi IT usaha kecil
+              </h3>
+              <p class="mt-2 flex-1 text-slate2">
+                Bingung memilih perangkat, menata jaringan kantor, atau mengatur
+                backup data? Kita bahas bareng.
+              </p>
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-service="Konsultasi IT usaha kecil"
+                class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
+                >Tanya layanan ini
+                <span
+                  class="transition group-hover:translate-x-1"
+                  aria-hidden="true"
+                  >&rarr;</span
+                ></a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ CARA KERJA ============ -->
+      <section id="cara-kerja" class="bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
+          <div class="text-center">
+            <p class="kicker reveal">Cara kerja</p>
+            <h2 class="section-title reveal mt-3" style="--d: 80ms">
+              Mudah dan cepat
+            </h2>
+          </div>
+          <ol class="relative mt-14 grid gap-12 md:grid-cols-3 md:gap-8">
+            <div
+              class="absolute left-[17%] right-[17%] top-10 hidden border-t-[3px] border-dashed border-amber md:block"
+              aria-hidden="true"
+            ></div>
+            <li class="reveal relative text-center" style="--d: 0ms">
+              <span
+                class="relative mx-auto grid h-20 w-20 place-items-center rounded-full bg-amber text-navy shadow-lg"
+              >
+                <svg
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"
+                  />
+                </svg>
+                <span
+                  class="absolute -right-1 -top-1 grid h-8 w-8 place-items-center rounded-full bg-navy font-display text-sm font-bold text-white"
+                  >1</span
+                >
+              </span>
+              <h3 class="mt-5 font-display text-2xl font-bold">
+                Ceritakan masalahnya
+              </h3>
+              <p class="mx-auto mt-2 max-w-xs text-slate2">
+                Chat lewat WhatsApp, jelaskan keluhan atau kebutuhanmu.
+              </p>
+            </li>
+            <li class="reveal relative text-center" style="--d: 150ms">
+              <span
+                class="relative mx-auto grid h-20 w-20 place-items-center rounded-full bg-navy text-amber shadow-lg"
+              >
+                <svg
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M6 3h12v18l-3-2-3 2-3-2-3 2z" />
+                  <path d="M9 8h6M9 12h6" />
+                </svg>
+                <span
+                  class="absolute -right-1 -top-1 grid h-8 w-8 place-items-center rounded-full bg-amber font-display text-sm font-bold text-navy"
+                  >2</span
+                >
+              </span>
+              <h3 class="mt-5 font-display text-2xl font-bold">
+                Sepakati estimasi
+              </h3>
+              <p class="mx-auto mt-2 max-w-xs text-slate2">
+                Kamu dapat perkiraan biaya dan waktu sebelum pekerjaan dimulai.
+              </p>
+            </li>
+            <li class="reveal relative text-center" style="--d: 300ms">
+              <span
+                class="relative mx-auto grid h-20 w-20 place-items-center rounded-full bg-amber text-navy shadow-lg"
+              >
+                <svg
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M8 12.5l3 3 5-6" />
+                </svg>
+                <span
+                  class="absolute -right-1 -top-1 grid h-8 w-8 place-items-center rounded-full bg-navy font-display text-sm font-bold text-white"
+                  >3</span
+                >
+              </span>
+              <h3 class="mt-5 font-display text-2xl font-bold">
+                Dikerjakan dan dijelaskan
+              </h3>
+              <p class="mx-auto mt-2 max-w-xs text-slate2">
+                Setelah selesai, kamu diberi tahu apa yang dikerjakan dan cara
+                merawatnya.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ TENTANG ============ -->
+      <section
+        id="tentang"
+        class="mx-auto grid max-w-6xl items-center gap-14 px-4 py-16 sm:px-6 md:grid-cols-2 md:py-24"
+      >
+        <div class="reveal relative mx-auto w-full max-w-md" aria-hidden="true">
+          <div class="absolute -inset-4 animate-blob bg-cream"></div>
+          <div
+            class="relative grid aspect-square place-items-center rounded-[2.5rem] bg-navy p-12 shadow-2xl"
+          >
+            <svg
+              viewBox="0 0 420 380"
+              class="w-full max-w-[250px] animate-float"
+            >
+              <path
+                d="M70 0H350C389 0 420 31 420 70V230C420 269 389 300 350 300H190L90 380V300H70C31 300 0 269 0 230V70C0 31 31 0 70 0Z"
+                fill="#FFB000"
+              />
+              <path
+                d="M105 85L175 150L105 215M220 215H315"
+                fill="none"
+                stroke="#10243E"
+                stroke-width="36"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="absolute -right-3 top-8 sm:-right-8">
+            <div class="card-float animate-float-alt text-sm font-semibold">
+              Estimasi jelas
+            </div>
+          </div>
+          <div class="absolute -left-3 bottom-16 sm:-left-8">
+            <div class="card-float animate-float text-sm font-semibold">
+              Bukan joki
+            </div>
           </div>
         </div>
+        <div>
+          <p class="kicker reveal">Tentang</p>
+          <h2 class="section-title reveal mt-3" style="--d: 80ms">
+            Teman yang paham IT
+          </h2>
+          <p
+            class="reveal mt-5 text-lg leading-relaxed text-slate2"
+            style="--d: 160ms"
+          >
+            Temanin IT dijalankan oleh praktisi IT support yang sehari-hari
+            menangani perangkat, jaringan, dan server di beberapa lokasi kantor.
+            Pengalaman itu dibawa ke layanan ini: pekerjaan rapi, penjelasan
+            mudah dimengerti, dan tidak membuat pelanggan bingung dengan istilah
+            teknis.
+          </p>
+          <ul class="mt-7 space-y-4 text-lg">
+            <li class="reveal flex gap-4" style="--d: 220ms">
+              <span
+                class="mt-0.5 grid h-8 w-8 flex-none place-items-center rounded-full bg-amber"
+                ><svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12l5 5L20 7" /></svg></span
+              ><span
+                ><strong>Jelas di awal.</strong> Estimasi biaya disepakati
+                sebelum dikerjakan.</span
+              >
+            </li>
+            <li class="reveal flex gap-4" style="--d: 300ms">
+              <span
+                class="mt-0.5 grid h-8 w-8 flex-none place-items-center rounded-full bg-amber"
+                ><svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12l5 5L20 7" /></svg></span
+              ><span
+                ><strong>Mudah dipahami.</strong> Dijelaskan dengan bahasa
+                sehari-hari.</span
+              >
+            </li>
+            <li class="reveal flex gap-4" style="--d: 380ms">
+              <span
+                class="mt-0.5 grid h-8 w-8 flex-none place-items-center rounded-full bg-amber"
+                ><svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12l5 5L20 7" /></svg></span
+              ><span
+                ><strong>Bimbingan, bukan joki.</strong> Kamu belajar dan
+                mengerjakan tugasmu sendiri.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
 
-        <div data-depth="40" class="absolute right-[6%] top-[22%] transition-transform duration-300 ease-out">
-          <div class="grid h-14 w-14 animate-float place-items-center rounded-2xl bg-white text-navy shadow-xl ring-1 ring-navy/5">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      <!-- ============ TESTIMONI ============ -->
+      <section id="testimoni" class="relative overflow-hidden bg-cream">
+        <div class="mx-auto max-w-5xl px-4 py-16 sm:px-6 md:py-24">
+          <div class="text-center">
+            <p class="kicker reveal">Testimoni</p>
+            <h2 class="section-title reveal mt-3" style="--d: 80ms">
+              Kata pelanggan
+            </h2>
           </div>
+
+          <div
+            id="testi-empty"
+            class="reveal relative mt-12 rounded-3xl border-2 border-dashed border-navy/25 bg-white/70 p-9 text-center"
+            style="--d: 160ms"
+          >
+            <span
+              class="font-display text-7xl font-black leading-none text-amber"
+              aria-hidden="true"
+              >&ldquo;</span
+            >
+            <p class="-mt-4 font-display text-3xl font-extrabold">
+              Testimoni pertama bisa dari kamu.
+            </p>
+            <p class="mx-auto mt-3 max-w-md text-lg text-slate2">
+              Kami baru memulai. Coba layanan Temanin IT, lalu ceritakan
+              pengalamanmu.
+            </p>
+            <a
+              data-wa-link
+              href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+              class="btn btn-amber mt-7"
+              >Jadi pelanggan pertama</a
+            >
+          </div>
+
+          <figure
+            id="testi-slider"
+            class="relative mt-12 hidden overflow-hidden rounded-3xl bg-white p-5 shadow-xl sm:p-8"
+            aria-live="polite"
+          >
+            <span
+              id="testi-demo"
+              class="absolute right-4 top-4 z-10 hidden rounded-full bg-amber px-3 py-1 text-xs font-bold uppercase tracking-wider text-navy shadow"
+              >Contoh tampilan</span
+            >
+            <div
+              id="testi-grid"
+              class="grid gap-8 md:grid-cols-2 md:items-center"
+            >
+              <div id="testi-media" class="min-w-0">
+                <button
+                  id="testi-photo-btn"
+                  type="button"
+                  aria-label="Perbesar foto"
+                  class="group relative block w-full overflow-hidden rounded-2xl bg-cream"
+                >
+                  <img
+                    id="testi-photo"
+                    src=""
+                    alt=""
+                    loading="lazy"
+                    class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                  <span
+                    id="testi-photo-label"
+                    class="absolute left-3 top-3 rounded-full bg-navy px-4 py-1.5 text-sm font-semibold text-white"
+                  ></span>
+                  <span
+                    class="absolute bottom-3 right-3 grid h-10 w-10 place-items-center rounded-full bg-white/90 text-navy"
+                    aria-hidden="true"
+                    ><svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                  ></span>
+                </button>
+                <div
+                  id="testi-thumbs"
+                  class="mt-3 flex gap-2 overflow-x-auto pb-1"
+                ></div>
+              </div>
+              <div class="min-w-0">
+                <span
+                  id="testi-service"
+                  class="inline-block rounded-full bg-cream px-4 py-1.5 text-sm font-semibold text-amber-ink"
+                ></span>
+                <div id="testi-problem-wrap" class="mt-4 hidden">
+                  <p class="kicker">Masalah</p>
+                  <p
+                    id="testi-problem"
+                    class="mt-1 text-lg leading-relaxed text-slate2"
+                  ></p>
+                </div>
+                <div class="mt-5">
+                  <p class="kicker">Hasil</p>
+                  <blockquote
+                    id="testi-text"
+                    class="mt-1 font-display text-xl font-bold leading-snug sm:text-2xl"
+                  ></blockquote>
+                </div>
+                <figcaption class="mt-6 flex items-center gap-3">
+                  <span
+                    id="testi-avatar"
+                    class="grid h-11 w-11 flex-none place-items-center rounded-full bg-navy font-display font-bold text-amber"
+                    aria-hidden="true"
+                  ></span>
+                  <div>
+                    <span id="testi-name" class="font-semibold"></span>
+                    <span
+                      id="testi-role"
+                      class="block text-sm text-slate2"
+                    ></span>
+                  </div>
+                </figcaption>
+              </div>
+            </div>
+            <div data-testi-nav class="mt-8 flex items-center justify-between">
+              <div id="testi-dots" class="flex items-center gap-2"></div>
+              <div class="flex gap-2">
+                <button
+                  id="testi-prev"
+                  type="button"
+                  aria-label="Testimoni sebelumnya"
+                  class="grid h-12 w-12 place-items-center rounded-full border-2 border-navy hover:bg-navy hover:text-white"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 5l-7 7 7 7" />
+                  </svg>
+                </button>
+                <button
+                  id="testi-next"
+                  type="button"
+                  aria-label="Testimoni berikutnya"
+                  class="grid h-12 w-12 place-items-center rounded-full border-2 border-navy hover:bg-navy hover:text-white"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </figure>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============ MARQUEE ============ -->
-  <div class="overflow-hidden py-6" aria-hidden="true">
-    <div class="marquee-pause -mx-4 -rotate-1 bg-navy py-4 text-white">
-      <div class="flex w-max animate-marquee items-center gap-8 whitespace-nowrap font-display text-xl font-bold">
-        <div class="flex items-center gap-8"><span>Servis PC dan laptop</span><span class="text-amber">&#10022;</span><span>Instal ulang</span><span class="text-amber">&#10022;</span><span>Cleaning</span><span class="text-amber">&#10022;</span><span>Upgrade SSD dan RAM</span><span class="text-amber">&#10022;</span><span>Website</span><span class="text-amber">&#10022;</span><span>Sistem sederhana</span><span class="text-amber">&#10022;</span><span>Bimbingan tugas IT</span><span class="text-amber">&#10022;</span><span>Konsultasi IT</span><span class="text-amber">&#10022;</span></div>
-        <div class="flex items-center gap-8"><span>Servis PC dan laptop</span><span class="text-amber">&#10022;</span><span>Instal ulang</span><span class="text-amber">&#10022;</span><span>Cleaning</span><span class="text-amber">&#10022;</span><span>Upgrade SSD dan RAM</span><span class="text-amber">&#10022;</span><span>Website</span><span class="text-amber">&#10022;</span><span>Sistem sederhana</span><span class="text-amber">&#10022;</span><span>Bimbingan tugas IT</span><span class="text-amber">&#10022;</span><span>Konsultasi IT</span><span class="text-amber">&#10022;</span></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============ FINDER MASALAH ============ -->
-  <section id="masalah" class="bg-cream">
-    <div class="mx-auto max-w-4xl px-4 py-16 text-center sm:px-6 md:py-24">
-      <p class="kicker reveal">Bingung mulai dari mana?</p>
-      <h2 class="section-title reveal mt-3" style="--d:80ms">Masalahmu apa?</h2>
-      <p class="reveal mt-4 text-lg text-slate2" style="--d:160ms">Pilih yang paling mirip, nanti kami arahkan ke layanan yang pas.</p>
-
-      <div id="finder-chips" class="reveal mt-8 flex flex-wrap justify-center gap-3" style="--d:220ms" role="group" aria-label="Pilih masalahmu"></div>
-
-      <div id="finder-result" class="mt-8 hidden rounded-3xl bg-white p-7 text-left shadow-[0_24px_50px_-20px_rgba(16,36,62,0.35)] sm:p-9" aria-live="polite">
-        <p class="kicker">Saran layanan</p>
-        <h3 id="finder-service" class="mt-2 font-display text-3xl font-extrabold"></h3>
-        <p id="finder-note" class="mt-3 text-lg leading-relaxed text-slate2"></p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a id="finder-wa" href="#kontak" target="_blank" rel="noopener" class="btn btn-amber">Konsultasikan lewat WhatsApp</a>
-          <a href="#layanan" class="btn btn-ghost">Lihat semua layanan</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ LAYANAN ============ -->
-  <section id="layanan" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
-    <div class="text-center">
-      <p class="kicker reveal">Layanan</p>
-      <h2 class="section-title reveal mt-3" style="--d:80ms">Yang bisa kami temanin</h2>
-      <p class="reveal mx-auto mt-4 max-w-xl text-lg text-slate2" style="--d:160ms">Pilih kategori lalu tanyakan kebutuhanmu. Harga disepakati di awal, tanpa kejutan.</p>
-    </div>
-
-    <div class="reveal mt-8 flex flex-wrap justify-center gap-2" role="group" aria-label="Filter layanan" style="--d:200ms">
-      <button type="button" data-filter="all" aria-pressed="true" class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber">Semua</button>
-      <button type="button" data-filter="servis" aria-pressed="false" class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber">Servis</button>
-      <button type="button" data-filter="sistem" aria-pressed="false" class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber">Sistem</button>
-      <button type="button" data-filter="bimbingan" aria-pressed="false" class="min-h-[46px] rounded-full border-2 border-navy px-6 text-sm font-semibold transition aria-pressed:bg-navy aria-pressed:text-white hover:border-amber">Bimbingan</button>
-    </div>
-
-    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <article data-cat="servis" class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]" style="--d:0ms">
-        <div class="grid h-40 place-items-center rounded-2xl bg-cream">
-          <svg class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20M9 8l-2 2 2 2M15 8l2 2-2 2"/></svg>
-        </div>
-        <div class="flex flex-1 flex-col p-3 pt-5">
-          <h3 class="font-display text-2xl font-bold">Servis PC dan laptop</h3>
-          <p class="mt-2 flex-1 text-slate2">Instal ulang, cleaning, ganti thermal paste, upgrade SSD dan RAM.</p>
-          <a href="#kontak" data-service="Servis PC dan laptop" class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold">Tanya layanan ini <span class="transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </article>
-
-      <article data-cat="servis" class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]" style="--d:100ms">
-        <div class="grid h-40 place-items-center rounded-2xl bg-[#FFE3A3]">
-          <svg class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M7.5 11h2l1.5-2.5 2 5 1.5-2.5h1"/></svg>
-        </div>
-        <div class="flex flex-1 flex-col p-3 pt-5">
-          <h3 class="font-display text-2xl font-bold">Diagnosa dan troubleshooting</h3>
-          <p class="mt-2 flex-1 text-slate2">Perangkat lemot, tidak mau menyala, error, atau WiFi bermasalah. Dicari penyebabnya dulu.</p>
-          <a href="#kontak" data-service="Diagnosa dan troubleshooting" class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold">Tanya layanan ini <span class="transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </article>
-
-      <article data-cat="sistem" class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]" style="--d:200ms">
-        <div class="grid h-40 place-items-center rounded-2xl bg-navy">
-          <svg class="h-16 w-16 text-amber transition duration-300 group-hover:-rotate-6 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
-        </div>
-        <div class="flex flex-1 flex-col p-3 pt-5">
-          <h3 class="font-display text-2xl font-bold">Website dan landing page</h3>
-          <p class="mt-2 flex-1 text-slate2">Website profil usaha yang ringan, rapi di HP, dan mudah ditemukan.</p>
-          <a href="#kontak" data-service="Website dan landing page" class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold">Tanya layanan ini <span class="transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </article>
-
-      <article data-cat="sistem" class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]" style="--d:0ms">
-        <div class="grid h-40 place-items-center rounded-2xl bg-navy-soft">
-          <svg class="h-16 w-16 text-amber transition duration-300 group-hover:-rotate-6 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
-        </div>
-        <div class="flex flex-1 flex-col p-3 pt-5">
-          <h3 class="font-display text-2xl font-bold">Sistem sederhana</h3>
-          <p class="mt-2 flex-1 text-slate2">Aplikasi untuk usaha kecil, misalnya pencatatan data, stok, atau pemesanan. Fitur dan batas revisi ditulis jelas di awal.</p>
-          <a href="#kontak" data-service="Sistem sederhana" class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold">Tanya layanan ini <span class="transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </article>
-
-      <article data-cat="bimbingan" class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]" style="--d:100ms">
-        <div class="grid h-40 place-items-center rounded-2xl bg-amber">
-          <svg class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></svg>
-        </div>
-        <div class="flex flex-1 flex-col p-3 pt-5">
-          <h3 class="font-display text-2xl font-bold">Bimbingan tugas IT</h3>
-          <p class="mt-2 flex-1 text-slate2">Dijelaskan konsepnya, dicari bersama penyebab error, diberi masukan. Tugasnya tetap kamu kerjakan sendiri.</p>
-          <a href="#kontak" data-service="Bimbingan tugas IT" class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold">Tanya layanan ini <span class="transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </article>
-
-      <article data-cat="bimbingan" class="reveal group flex flex-col rounded-3xl bg-white p-4 shadow-sm ring-1 ring-navy/10 transition duration-300 hover:-translate-y-2 hover:shadow-[0_28px_50px_-20px_rgba(16,36,62,0.4)]" style="--d:200ms">
-        <div class="grid h-40 place-items-center rounded-2xl bg-cream">
-          <svg class="h-16 w-16 text-navy transition duration-300 group-hover:-rotate-6 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5l-6 5.5M12 11.5l6 5.5"/></svg>
-        </div>
-        <div class="flex flex-1 flex-col p-3 pt-5">
-          <h3 class="font-display text-2xl font-bold">Konsultasi IT usaha kecil</h3>
-          <p class="mt-2 flex-1 text-slate2">Bingung memilih perangkat, menata jaringan kantor, atau mengatur backup data? Kita bahas bareng.</p>
-          <a href="#kontak" data-service="Konsultasi IT usaha kecil" class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold">Tanya layanan ini <span class="transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ CARA KERJA ============ -->
-  <section id="cara-kerja" class="bg-white">
-    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
-      <div class="text-center">
-        <p class="kicker reveal">Cara kerja</p>
-        <h2 class="section-title reveal mt-3" style="--d:80ms">Mudah dan cepat</h2>
-      </div>
-      <ol class="relative mt-14 grid gap-12 md:grid-cols-3 md:gap-8">
-        <div class="absolute left-[17%] right-[17%] top-10 hidden border-t-[3px] border-dashed border-amber md:block" aria-hidden="true"></div>
-        <li class="reveal relative text-center" style="--d:0ms">
-          <span class="relative mx-auto grid h-20 w-20 place-items-center rounded-full bg-amber text-navy shadow-lg">
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
-            <span class="absolute -right-1 -top-1 grid h-8 w-8 place-items-center rounded-full bg-navy font-display text-sm font-bold text-white">1</span>
-          </span>
-          <h3 class="mt-5 font-display text-2xl font-bold">Ceritakan masalahnya</h3>
-          <p class="mx-auto mt-2 max-w-xs text-slate2">Chat lewat WhatsApp, jelaskan keluhan atau kebutuhanmu.</p>
-        </li>
-        <li class="reveal relative text-center" style="--d:150ms">
-          <span class="relative mx-auto grid h-20 w-20 place-items-center rounded-full bg-navy text-amber shadow-lg">
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
-            <span class="absolute -right-1 -top-1 grid h-8 w-8 place-items-center rounded-full bg-amber font-display text-sm font-bold text-navy">2</span>
-          </span>
-          <h3 class="mt-5 font-display text-2xl font-bold">Sepakati estimasi</h3>
-          <p class="mx-auto mt-2 max-w-xs text-slate2">Kamu dapat perkiraan biaya dan waktu sebelum pekerjaan dimulai.</p>
-        </li>
-        <li class="reveal relative text-center" style="--d:300ms">
-          <span class="relative mx-auto grid h-20 w-20 place-items-center rounded-full bg-amber text-navy shadow-lg">
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>
-            <span class="absolute -right-1 -top-1 grid h-8 w-8 place-items-center rounded-full bg-navy font-display text-sm font-bold text-white">3</span>
-          </span>
-          <h3 class="mt-5 font-display text-2xl font-bold">Dikerjakan dan dijelaskan</h3>
-          <p class="mx-auto mt-2 max-w-xs text-slate2">Setelah selesai, kamu diberi tahu apa yang dikerjakan dan cara merawatnya.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ TENTANG ============ -->
-  <section id="tentang" class="mx-auto grid max-w-6xl items-center gap-14 px-4 py-16 sm:px-6 md:grid-cols-2 md:py-24">
-    <div class="reveal relative mx-auto w-full max-w-md" aria-hidden="true">
-      <div class="absolute -inset-4 animate-blob bg-cream"></div>
-      <div class="relative grid aspect-square place-items-center rounded-[2.5rem] bg-navy p-12 shadow-2xl">
-        <svg viewBox="0 0 420 380" class="w-full max-w-[250px] animate-float">
-          <path d="M70 0H350C389 0 420 31 420 70V230C420 269 389 300 350 300H190L90 380V300H70C31 300 0 269 0 230V70C0 31 31 0 70 0Z" fill="#FFB000"/>
-          <path d="M105 85L175 150L105 215M220 215H315" fill="none" stroke="#10243E" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="absolute -right-3 top-8 sm:-right-8"><div class="card-float animate-float-alt text-sm font-semibold">Estimasi jelas</div></div>
-      <div class="absolute -left-3 bottom-16 sm:-left-8"><div class="card-float animate-float text-sm font-semibold">Bukan joki</div></div>
-    </div>
-    <div>
-      <p class="kicker reveal">Tentang</p>
-      <h2 class="section-title reveal mt-3" style="--d:80ms">Teman yang paham IT</h2>
-      <p class="reveal mt-5 text-lg leading-relaxed text-slate2" style="--d:160ms">
-        Temanin IT dijalankan oleh praktisi IT support yang sehari-hari menangani perangkat, jaringan, dan server di beberapa lokasi kantor. Pengalaman itu dibawa ke layanan ini: pekerjaan rapi, penjelasan mudah dimengerti, dan tidak membuat pelanggan bingung dengan istilah teknis.
-      </p>
-      <ul class="mt-7 space-y-4 text-lg">
-        <li class="reveal flex gap-4" style="--d:220ms"><span class="mt-0.5 grid h-8 w-8 flex-none place-items-center rounded-full bg-amber"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span><strong>Jelas di awal.</strong> Estimasi biaya disepakati sebelum dikerjakan.</span></li>
-        <li class="reveal flex gap-4" style="--d:300ms"><span class="mt-0.5 grid h-8 w-8 flex-none place-items-center rounded-full bg-amber"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span><strong>Mudah dipahami.</strong> Dijelaskan dengan bahasa sehari-hari.</span></li>
-        <li class="reveal flex gap-4" style="--d:380ms"><span class="mt-0.5 grid h-8 w-8 flex-none place-items-center rounded-full bg-amber"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span><strong>Bimbingan, bukan joki.</strong> Kamu belajar dan mengerjakan tugasmu sendiri.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ TESTIMONI ============ -->
-  <section id="testimoni" class="relative overflow-hidden bg-cream">
-    <div class="mx-auto max-w-5xl px-4 py-16 sm:px-6 md:py-24">
-      <div class="text-center">
-        <p class="kicker reveal">Testimoni</p>
-        <h2 class="section-title reveal mt-3" style="--d:80ms">Kata pelanggan</h2>
-      </div>
-
-      <div id="testi-empty" class="reveal relative mt-12 rounded-3xl border-2 border-dashed border-navy/25 bg-white/70 p-9 text-center" style="--d:160ms">
-        <span class="font-display text-7xl font-black leading-none text-amber" aria-hidden="true">&ldquo;</span>
-        <p class="-mt-4 font-display text-3xl font-extrabold">Testimoni pertama bisa dari kamu.</p>
-        <p class="mx-auto mt-3 max-w-md text-lg text-slate2">Kami baru memulai. Coba layanan Temanin IT, lalu ceritakan pengalamanmu.</p>
-        <a data-wa-link href="#kontak" class="btn btn-amber mt-7">Jadi pelanggan pertama</a>
-      </div>
-
-      <figure id="testi-slider" class="relative mt-12 hidden overflow-hidden rounded-3xl bg-white p-5 shadow-xl sm:p-8" aria-live="polite">
-        <span id="testi-demo" class="absolute right-4 top-4 z-10 hidden rounded-full bg-amber px-3 py-1 text-xs font-bold uppercase tracking-wider text-navy shadow">Contoh tampilan</span>
-        <div id="testi-grid" class="grid gap-8 md:grid-cols-2 md:items-center">
-          <div id="testi-media" class="min-w-0">
-            <button id="testi-photo-btn" type="button" aria-label="Perbesar foto" class="group relative block w-full overflow-hidden rounded-2xl bg-cream">
-              <img id="testi-photo" src="" alt="" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105">
-              <span id="testi-photo-label" class="absolute left-3 top-3 rounded-full bg-navy px-4 py-1.5 text-sm font-semibold text-white"></span>
-              <span class="absolute bottom-3 right-3 grid h-10 w-10 place-items-center rounded-full bg-white/90 text-navy" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      <!-- ============ KONTAK ============ -->
+      <section id="kontak" class="px-4 py-16 sm:px-6 md:py-24">
+        <div
+          class="relative mx-auto grid max-w-6xl gap-10 overflow-hidden rounded-[2rem] bg-navy p-7 sm:p-12 lg:grid-cols-2 lg:gap-14 lg:p-16"
+        >
+          <div
+            class="pointer-events-none absolute -right-20 -top-20 h-72 w-72 animate-blob bg-amber/25"
+            aria-hidden="true"
+          ></div>
+          <div
+            class="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 animate-blob rounded-full bg-white/5"
+            aria-hidden="true"
+          ></div>
+          <div class="reveal relative text-white">
+            <p
+              class="text-sm font-semibold uppercase tracking-[0.18em] text-amber"
+            >
+              Kontak
+            </p>
+            <h2
+              class="mt-3 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl"
+            >
+              Yuk, ngobrol dulu.
+            </h2>
+            <p class="mt-5 text-lg leading-relaxed text-sky2">
+              Isi form ini, lalu pesanmu otomatis terbuka di WhatsApp.
+              Konsultasi awal tidak mengikat.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a
+                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-amber"
+              >
+                Langsung chat WhatsApp
+              </a>
+              <a
+                data-ig-link
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener"
+                class="btn border-2 border-white/40 text-white hover:border-amber hover:text-amber"
+                >Instagram @temaninit</a
+              >
+            </div>
+          </div>
+          <form
+            id="contact-form"
+            class="reveal relative space-y-5 rounded-3xl bg-white p-6 text-navy shadow-2xl sm:p-8"
+            style="--d: 150ms"
+          >
+            <div>
+              <label for="f-name" class="mb-1.5 block font-semibold"
+                >Nama</label
+              >
+              <input
+                id="f-name"
+                type="text"
+                required
+                autocomplete="name"
+                class="min-h-[52px] w-full rounded-2xl border border-navy/25 bg-paper px-4 py-2 focus:border-navy"
+              />
+            </div>
+            <div>
+              <label for="f-service" class="mb-1.5 block font-semibold"
+                >Kebutuhan</label
+              >
+              <select
+                id="f-service"
+                class="min-h-[52px] w-full rounded-2xl border border-navy/25 bg-paper px-4 py-2 focus:border-navy"
+              >
+                <option>Servis PC dan laptop</option>
+                <option>Diagnosa dan troubleshooting</option>
+                <option>Website dan landing page</option>
+                <option>Sistem sederhana</option>
+                <option>Bimbingan tugas IT</option>
+                <option>Konsultasi IT usaha kecil</option>
+              </select>
+            </div>
+            <div>
+              <label for="f-msg" class="mb-1.5 block font-semibold"
+                >Ceritakan singkat
+                <span class="font-normal text-slate2">(opsional)</span></label
+              >
+              <textarea
+                id="f-msg"
+                rows="4"
+                class="w-full rounded-2xl border border-navy/25 bg-paper px-4 py-3 focus:border-navy"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-amber w-full">
+              Kirim lewat WhatsApp
             </button>
-            <div id="testi-thumbs" class="mt-3 flex gap-2 overflow-x-auto pb-1"></div>
-          </div>
-          <div class="min-w-0">
-            <span id="testi-service" class="inline-block rounded-full bg-cream px-4 py-1.5 text-sm font-semibold text-amber-ink"></span>
-            <div id="testi-problem-wrap" class="mt-4 hidden">
-              <p class="kicker">Masalah</p>
-              <p id="testi-problem" class="mt-1 text-lg leading-relaxed text-slate2"></p>
-            </div>
-            <div class="mt-5">
-              <p class="kicker">Hasil</p>
-              <blockquote id="testi-text" class="mt-1 font-display text-xl font-bold leading-snug sm:text-2xl"></blockquote>
-            </div>
-            <figcaption class="mt-6 flex items-center gap-3">
-              <span id="testi-avatar" class="grid h-11 w-11 flex-none place-items-center rounded-full bg-navy font-display font-bold text-amber" aria-hidden="true"></span>
-              <div>
-                <span id="testi-name" class="font-semibold"></span>
-                <span id="testi-role" class="block text-sm text-slate2"></span>
-              </div>
-            </figcaption>
-          </div>
+          </form>
         </div>
-        <div data-testi-nav class="mt-8 flex items-center justify-between">
-          <div id="testi-dots" class="flex items-center gap-2"></div>
-          <div class="flex gap-2">
-            <button id="testi-prev" type="button" aria-label="Testimoni sebelumnya" class="grid h-12 w-12 place-items-center rounded-full border-2 border-navy hover:bg-navy hover:text-white"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-            <button id="testi-next" type="button" aria-label="Testimoni berikutnya" class="grid h-12 w-12 place-items-center rounded-full border-2 border-navy hover:bg-navy hover:text-white"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-          </div>
-        </div>
-      </figure>
-    </div>
-  </section>
+      </section>
+    </main>
 
-  <!-- ============ KONTAK ============ -->
-  <section id="kontak" class="px-4 py-16 sm:px-6 md:py-24">
-    <div class="relative mx-auto grid max-w-6xl gap-10 overflow-hidden rounded-[2rem] bg-navy p-7 sm:p-12 lg:grid-cols-2 lg:gap-14 lg:p-16">
-      <div class="pointer-events-none absolute -right-20 -top-20 h-72 w-72 animate-blob bg-amber/25" aria-hidden="true"></div>
-      <div class="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 animate-blob rounded-full bg-white/5" aria-hidden="true"></div>
-      <div class="reveal relative text-white">
-        <p class="text-sm font-semibold uppercase tracking-[0.18em] text-amber">Kontak</p>
-        <h2 class="mt-3 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl">Yuk, ngobrol dulu.</h2>
-        <p class="mt-5 text-lg leading-relaxed text-sky2">Isi form ini, lalu pesanmu otomatis terbuka di WhatsApp. Konsultasi awal tidak mengikat.</p>
-        <div class="mt-8 flex flex-wrap gap-3">
-          <a data-wa-link href="#kontak" class="btn btn-amber">Langsung chat WhatsApp</a>
-          <a data-ig-link href="https://instagram.com/" target="_blank" rel="noopener" class="btn border-2 border-white/40 text-white hover:border-amber hover:text-amber">Instagram @temaninit</a>
-        </div>
+    <footer class="bg-navy text-sky2">
+      <div
+        class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-4 py-10 sm:px-6 md:flex-row"
+      >
+        <p class="font-display text-xl font-extrabold text-white">
+          Temanin <span class="text-amber">IT</span>
+          <span class="font-sans text-sm font-normal text-sky2"
+            >&bull; Temanin kamu urusan IT</span
+          >
+        </p>
+        <nav
+          class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm"
+          aria-label="Menu footer"
+        >
+          <a class="py-2 hover:text-amber" href="#layanan">Layanan</a>
+          <a class="py-2 hover:text-amber" href="#cara-kerja">Cara kerja</a>
+          <a class="py-2 hover:text-amber" href="#tentang">Tentang</a>
+          <a class="py-2 hover:text-amber" href="#kontak">Kontak</a>
+        </nav>
+        <p class="text-sm">
+          &copy; <span id="year"></span> Temanin IT. Semua hak dilindungi.
+        </p>
       </div>
-      <form id="contact-form" class="reveal relative space-y-5 rounded-3xl bg-white p-6 text-navy shadow-2xl sm:p-8" style="--d:150ms">
-        <div>
-          <label for="f-name" class="mb-1.5 block font-semibold">Nama</label>
-          <input id="f-name" type="text" required autocomplete="name" class="min-h-[52px] w-full rounded-2xl border border-navy/25 bg-paper px-4 py-2 focus:border-navy">
-        </div>
-        <div>
-          <label for="f-service" class="mb-1.5 block font-semibold">Kebutuhan</label>
-          <select id="f-service" class="min-h-[52px] w-full rounded-2xl border border-navy/25 bg-paper px-4 py-2 focus:border-navy">
-            <option>Servis PC dan laptop</option>
-            <option>Diagnosa dan troubleshooting</option>
-            <option>Website dan landing page</option>
-            <option>Sistem sederhana</option>
-            <option>Bimbingan tugas IT</option>
-            <option>Konsultasi IT usaha kecil</option>
-          </select>
-        </div>
-        <div>
-          <label for="f-msg" class="mb-1.5 block font-semibold">Ceritakan singkat <span class="font-normal text-slate2">(opsional)</span></label>
-          <textarea id="f-msg" rows="4" class="w-full rounded-2xl border border-navy/25 bg-paper px-4 py-3 focus:border-navy"></textarea>
-        </div>
-        <button type="submit" class="btn btn-amber w-full">Kirim lewat WhatsApp</button>
-      </form>
-    </div>
-  </section>
-</main>
+    </footer>
 
-<footer class="bg-navy text-sky2">
-  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-4 py-10 sm:px-6 md:flex-row">
-    <p class="font-display text-xl font-extrabold text-white">Temanin <span class="text-amber">IT</span> <span class="font-sans text-sm font-normal text-sky2">&bull; Temanin kamu urusan IT</span></p>
-    <nav class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm" aria-label="Menu footer">
-      <a class="py-2 hover:text-amber" href="#layanan">Layanan</a>
-      <a class="py-2 hover:text-amber" href="#cara-kerja">Cara kerja</a>
-      <a class="py-2 hover:text-amber" href="#tentang">Tentang</a>
-      <a class="py-2 hover:text-amber" href="#kontak">Kontak</a>
-    </nav>
-    <p class="text-sm">&copy; <span id="year"></span> Temanin IT. Semua hak dilindungi.</p>
-  </div>
-</footer>
-
-<!-- Tombol kembali ke atas -->
-<button id="to-top" type="button" aria-label="Kembali ke atas" data-show="false"
-  class="pointer-events-none fixed bottom-24 right-5 z-40 grid h-12 w-12 translate-y-24 place-items-center rounded-full bg-navy text-amber opacity-0 shadow-[0_14px_30px_-8px_rgba(16,36,62,0.5)] transition duration-300 hover:bg-navy-soft data-[show=true]:pointer-events-auto data-[show=true]:translate-y-0 data-[show=true]:opacity-100">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-</button>
-
-<!-- Tombol WhatsApp melayang -->
-<a id="fab" data-wa-link href="#kontak" aria-label="Chat WhatsApp" class="pointer-events-none fixed bottom-5 right-5 z-40 inline-flex h-14 translate-y-24 items-center gap-2 rounded-full bg-amber px-5 font-semibold text-navy opacity-0 shadow-[0_14px_30px_-8px_rgba(16,36,62,0.5)] transition duration-300 hover:bg-amber-dark data-[show=true]:pointer-events-auto data-[show=true]:translate-y-0 data-[show=true]:opacity-100" data-show="false">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
-  <span class="hidden sm:inline">Chat</span>
-</a>
-
-<!-- Pembesar foto testimoni -->
-<dialog id="lightbox" class="m-auto max-h-[92vh] max-w-[94vw] bg-transparent p-0 backdrop:bg-navy/85 backdrop:backdrop-blur-sm">
-  <div class="relative">
-    <img id="lightbox-img" src="" alt="" class="max-h-[88vh] max-w-[94vw] rounded-2xl object-contain">
-    <button id="lightbox-close" type="button" aria-label="Tutup foto" class="absolute right-3 top-3 grid h-11 w-11 place-items-center rounded-full bg-white text-navy shadow-lg">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <!-- Tombol kembali ke atas -->
+    <button
+      id="to-top"
+      type="button"
+      aria-label="Kembali ke atas"
+      data-show="false"
+      class="pointer-events-none fixed bottom-24 right-5 z-40 grid h-12 w-12 translate-y-24 place-items-center rounded-full bg-navy text-amber opacity-0 shadow-[0_14px_30px_-8px_rgba(16,36,62,0.5)] transition duration-300 hover:bg-navy-soft data-[show=true]:pointer-events-auto data-[show=true]:translate-y-0 data-[show=true]:opacity-100"
+    >
+      <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
     </button>
-  </div>
-</dialog>
 
-<script src="config.js"></script>
-<script src="testimonials.js"></script>
-<script src="main.js"></script>
-</body>
+    <!-- Tombol WhatsApp melayang -->
+    <a
+      id="fab"
+      data-wa-link
+      href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+      aria-label="Chat WhatsApp"
+      class="pointer-events-none fixed bottom-5 right-5 z-40 inline-flex h-14 translate-y-24 items-center gap-2 rounded-full bg-amber px-5 font-semibold text-navy opacity-0 shadow-[0_14px_30px_-8px_rgba(16,36,62,0.5)] transition duration-300 hover:bg-amber-dark data-[show=true]:pointer-events-auto data-[show=true]:translate-y-0 data-[show=true]:opacity-100"
+      data-show="false"
+    >
+      <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
+      </svg>
+      <span class="hidden sm:inline">Chat</span>
+    </a>
+
+    <!-- Pembesar foto testimoni -->
+    <dialog
+      id="lightbox"
+      class="m-auto max-h-[92vh] max-w-[94vw] bg-transparent p-0 backdrop:bg-navy/85 backdrop:backdrop-blur-sm"
+    >
+      <div class="relative">
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          class="max-h-[88vh] max-w-[94vw] rounded-2xl object-contain"
+        />
+        <button
+          id="lightbox-close"
+          type="button"
+          aria-label="Tutup foto"
+          class="absolute right-3 top-3 grid h-11 w-11 place-items-center rounded-full bg-white text-navy shadow-lg"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </dialog>
+
+    <script src="config.js"></script>
+    <script src="testimonials.js"></script>
+    <script src="main.js"></script>
+  </body>
 </html>
