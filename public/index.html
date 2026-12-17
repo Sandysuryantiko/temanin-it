@@ -111,8 +111,8 @@
         <div class="flex items-center gap-2">
           <a
             data-wa-link
-            href="https://wa.me/6289506405509"
-            class="btn btn-navy hidden !min-h-[46px] !px-6 !py-2 text-sm sm:inline-flex"
+            href="#kontak"
+            class="btn btn-navy hidden !min-h-[46px] !px-6 !py-2 text-sm md:inline-flex"
             >Chat WhatsApp</a
           >
           <button
@@ -121,7 +121,7 @@
             aria-expanded="false"
             aria-controls="mobile-menu"
             aria-label="Buka menu"
-            class="grid h-12 w-12 place-items-center rounded-full hover:bg-navy/5 md:hidden"
+            class="fixed right-4 top-3 z-[56] grid h-12 w-12 place-items-center rounded-full bg-white text-navy shadow-[0_8px_24px_-6px_rgba(16,36,62,0.4)] ring-1 ring-navy/10 transition hover:bg-cream md:hidden"
           >
             <svg
               width="26"
@@ -138,58 +138,6 @@
           </button>
         </div>
       </div>
-      <nav
-        id="mobile-menu"
-        data-open="false"
-        aria-label="Menu seluler"
-        class="invisible absolute right-4 top-[4.5rem] w-60 origin-top-right scale-95 rounded-2xl bg-white p-2 opacity-0 shadow-[0_24px_50px_-12px_rgba(16,36,62,0.45)] ring-1 ring-navy/10 transition duration-200 data-[open=true]:visible data-[open=true]:scale-100 data-[open=true]:opacity-100 md:hidden"
-      >
-        <ul class="flex flex-col text-base font-medium">
-          <li>
-            <a
-              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
-              href="#layanan"
-              >Layanan</a
-            >
-          </li>
-          <li>
-            <a
-              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
-              href="#cara-kerja"
-              >Cara kerja</a
-            >
-          </li>
-          <li>
-            <a
-              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
-              href="#tentang"
-              >Tentang</a
-            >
-          </li>
-          <li>
-            <a
-              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
-              href="#testimoni"
-              >Testimoni</a
-            >
-          </li>
-          <li>
-            <a
-              class="block rounded-xl px-4 py-2.5 hover:bg-cream"
-              href="#kontak"
-              >Kontak</a
-            >
-          </li>
-          <li class="p-1 pt-2">
-            <a
-              data-wa-link
-              href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-              class="btn btn-amber w-full !min-h-[46px] !py-2 text-sm"
-              >Chat WhatsApp</a
-            >
-          </li>
-        </ul>
-      </nav>
     </header>
 
     <main>
@@ -242,7 +190,8 @@
             >
               <a
                 data-wa-link
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                data-wa-text="Halo Temanin IT, saya mau konsultasi soal IT. Boleh minta info layanan dan estimasinya?"
+                href="#kontak"
                 class="btn btn-amber"
                 >Konsultasi via WhatsApp</a
               >
@@ -513,7 +462,7 @@
             <div class="mt-6 flex flex-wrap gap-3">
               <a
                 id="finder-wa"
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+                href="#kontak"
                 target="_blank"
                 rel="noopener"
                 class="btn btn-amber"
@@ -614,10 +563,11 @@
                 RAM.
               </p>
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                data-service="Servis PC dan laptop"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya soal layanan: Servis PC dan laptop. Boleh minta info dan estimasinya?"
+                href="#kontak"
                 class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
-                >Tanya layanan ini
+                >Tanya via WhatsApp
                 <span
                   class="transition group-hover:translate-x-1"
                   aria-hidden="true"
@@ -656,10 +606,11 @@
                 Dicari penyebabnya dulu.
               </p>
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                data-service="Diagnosa dan troubleshooting"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya soal layanan: Diagnosa dan troubleshooting. Boleh minta info dan estimasinya?"
+                href="#kontak"
                 class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
-                >Tanya layanan ini
+                >Tanya via WhatsApp
                 <span
                   class="transition group-hover:translate-x-1"
                   aria-hidden="true"
@@ -700,10 +651,11 @@
                 ditemukan.
               </p>
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                data-service="Website dan landing page"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya soal layanan: Website dan landing page. Boleh minta info dan estimasinya?"
+                href="#kontak"
                 class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
-                >Tanya layanan ini
+                >Tanya via WhatsApp
                 <span
                   class="transition group-hover:translate-x-1"
                   aria-hidden="true"
@@ -742,10 +694,11 @@
                 pemesanan. Fitur dan batas revisi ditulis jelas di awal.
               </p>
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                data-service="Sistem sederhana"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya soal layanan: Sistem sederhana. Boleh minta info dan estimasinya?"
+                href="#kontak"
                 class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
-                >Tanya layanan ini
+                >Tanya via WhatsApp
                 <span
                   class="transition group-hover:translate-x-1"
                   aria-hidden="true"
@@ -784,10 +737,11 @@
                 masukan. Tugasnya tetap kamu kerjakan sendiri.
               </p>
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                data-service="Bimbingan tugas IT"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya soal layanan: Bimbingan tugas IT. Boleh minta info dan estimasinya?"
+                href="#kontak"
                 class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
-                >Tanya layanan ini
+                >Tanya via WhatsApp
                 <span
                   class="transition group-hover:translate-x-1"
                   aria-hidden="true"
@@ -828,10 +782,11 @@
                 backup data? Kita bahas bareng.
               </p>
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                data-service="Konsultasi IT usaha kecil"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya soal layanan: Konsultasi IT usaha kecil. Boleh minta info dan estimasinya?"
+                href="#kontak"
                 class="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold"
-                >Tanya layanan ini
+                >Tanya via WhatsApp
                 <span
                   class="transition group-hover:translate-x-1"
                   aria-hidden="true"
@@ -1101,7 +1056,8 @@
             </p>
             <a
               data-wa-link
-              href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+              data-wa-text="Halo Temanin IT, saya tertarik mencoba layanan Anda. Boleh tanya-tanya dulu?"
+              href="#kontak"
               class="btn btn-amber mt-7"
               >Jadi pelanggan pertama</a
             >
@@ -1275,13 +1231,12 @@
             </p>
             <div class="mt-8 flex flex-wrap gap-3">
               <a
-                href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
-                target="_blank"
-                rel="noopener noreferrer"
+                data-wa-link
+                data-wa-text="Halo Temanin IT, saya mau tanya-tanya dulu soal layanan IT."
+                href="#kontak"
                 class="btn btn-amber"
+                >Langsung chat WhatsApp</a
               >
-                Langsung chat WhatsApp
-              </a>
               <a
                 data-ig-link
                 href="https://instagram.com/"
@@ -1346,7 +1301,7 @@
 
     <footer class="bg-navy text-sky2">
       <div
-        class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-4 py-10 sm:px-6 md:flex-row"
+        class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 pb-28 pt-10 text-center sm:px-6 md:flex-row md:py-10 md:text-left"
       >
         <p class="font-display text-xl font-extrabold text-white">
           Temanin <span class="text-amber">IT</span>
@@ -1354,49 +1309,71 @@
             >&bull; Temanin kamu urusan IT</span
           >
         </p>
-        <nav
-          class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm"
-          aria-label="Menu footer"
-        >
-          <a class="py-2 hover:text-amber" href="#layanan">Layanan</a>
-          <a class="py-2 hover:text-amber" href="#cara-kerja">Cara kerja</a>
-          <a class="py-2 hover:text-amber" href="#tentang">Tentang</a>
-          <a class="py-2 hover:text-amber" href="#kontak">Kontak</a>
-        </nav>
         <p class="text-sm">
           &copy; <span id="year"></span> Temanin IT. Semua hak dilindungi.
         </p>
       </div>
     </footer>
 
-    <!-- Tombol kembali ke atas -->
-    <button
-      id="to-top"
-      type="button"
-      aria-label="Kembali ke atas"
-      data-show="false"
-      class="pointer-events-none fixed bottom-24 right-5 z-40 grid h-12 w-12 translate-y-24 place-items-center rounded-full bg-navy text-amber opacity-0 shadow-[0_14px_30px_-8px_rgba(16,36,62,0.5)] transition duration-300 hover:bg-navy-soft data-[show=true]:pointer-events-auto data-[show=true]:translate-y-0 data-[show=true]:opacity-100"
+    <!-- Panel menu HP: dibuka dari tombol hamburger yang menempel di kanan atas layar -->
+    <nav
+      id="mobile-menu"
+      data-open="false"
+      data-from="top"
+      aria-label="Menu seluler"
+      class="invisible fixed right-4 z-[55] w-60 scale-95 rounded-2xl bg-white p-2 opacity-0 shadow-[0_24px_50px_-12px_rgba(16,36,62,0.45)] ring-1 ring-navy/10 transition duration-200 data-[from=bottom]:origin-bottom-right data-[from=top]:origin-top-right data-[open=true]:visible data-[open=true]:scale-100 data-[open=true]:opacity-100 md:hidden"
     >
-      <svg
-        width="22"
-        height="22"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M12 19V5M5 12l7-7 7 7" />
-      </svg>
-    </button>
+      <ul class="flex flex-col text-base font-medium">
+        <li>
+          <a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#beranda"
+            >Beranda</a
+          >
+        </li>
+        <li>
+          <a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#layanan"
+            >Layanan</a
+          >
+        </li>
+        <li>
+          <a
+            class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+            href="#cara-kerja"
+            >Cara kerja</a
+          >
+        </li>
+        <li>
+          <a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#tentang"
+            >Tentang</a
+          >
+        </li>
+        <li>
+          <a
+            class="block rounded-xl px-4 py-2.5 hover:bg-cream"
+            href="#testimoni"
+            >Testimoni</a
+          >
+        </li>
+        <li>
+          <a class="block rounded-xl px-4 py-2.5 hover:bg-cream" href="#kontak"
+            >Kontak</a
+          >
+        </li>
+        <li class="p-1 pt-2">
+          <a
+            data-wa-link
+            href="#kontak"
+            class="btn btn-amber w-full !min-h-[46px] !py-2 text-sm"
+            >Chat WhatsApp</a
+          >
+        </li>
+      </ul>
+    </nav>
 
     <!-- Tombol WhatsApp melayang -->
     <a
       id="fab"
       data-wa-link
-      href="https://wa.me/6289506405509?text=Halo%2C%20saya%20tertarik%20dan%20ingin%20bertanya."
+      href="#kontak"
       aria-label="Chat WhatsApp"
       class="pointer-events-none fixed bottom-5 right-5 z-40 inline-flex h-14 translate-y-24 items-center gap-2 rounded-full bg-amber px-5 font-semibold text-navy opacity-0 shadow-[0_14px_30px_-8px_rgba(16,36,62,0.5)] transition duration-300 hover:bg-amber-dark data-[show=true]:pointer-events-auto data-[show=true]:translate-y-0 data-[show=true]:opacity-100"
       data-show="false"
