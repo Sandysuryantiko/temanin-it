@@ -1,0 +1,13 @@
+{
+  "name": "temanin-it",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page Temanin IT (HTML, Tailwind CSS, JavaScript)",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./public/style.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./public/style.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#FFE3A3"/>
+  <rect x="300" y="190" width="600" height="400" rx="28" fill="#10243E"/>
+  <rect x="330" y="220" width="540" height="340" rx="14" fill="#0B1A30"/>
+  <path d="M170 620h860l-70 80H240z" fill="#17345A"/>
+  <path d="M510 395l65 65 120-130" fill="none" stroke="#FFB000" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="800" font-family="sans-serif" font-size="44" font-weight="700" text-anchor="middle" fill="#10243E">CONTOH FOTO: SESUDAH</text>
+</svg>

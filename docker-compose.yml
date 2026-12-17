@@ -1,0 +1,22 @@
+services:
+  web:
+    build: .
+    image: temanin-it:latest
+    container_name: temanin-it
+    restart: unless-stopped
+    ports:
+      - "8080:80"   # ubah port kiri jika 8080 sudah terpakai
+
+  # OPSIONAL: Cloudflare Tunnel di stack yang sama (tanpa buka port router).
+  # Buat tunnel di dashboard Cloudflare Zero Trust, salin token, lalu hapus tanda # di bawah.
+  # Di dashboard, arahkan Public Hostname ke  http://web:80
+  #
+  # cloudflared:
+  #   image: cloudflare/cloudflared:latest
+  #   container_name: temanin-it-tunnel
+  #   restart: unless-stopped
+  #   command: tunnel --no-autoupdate run
+  #   environment:
+  #     - TUNNEL_TOKEN=${TUNNEL_TOKEN}
+  #   depends_on:
+  #     - web
